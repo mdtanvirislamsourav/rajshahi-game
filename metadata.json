@@ -1,0 +1,6 @@
+{
+  "name": "Rajshahi: The Mango Quest",
+  "description": "A 3D open-world adventure game inspired by Rajshahi, Bangladesh featuring Varendra University, Padma River, Shaheb Bazar, mango orchards, traffic, NPCs, and 20 missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'DM Sans', 'Hind Siliguri', system-ui, sans-serif;
+    background-color: #0e1a14;
+    color: #f6f3ea;
+  }
+}
+
+.font-display {
+  font-family: 'Bricolage Grotesque', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+.font-bn {
+  font-family: 'Hind Siliguri', 'DM Sans', sans-serif;
+}
+
+.font-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars inside modals */
+.game-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.game-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.game-scroll::-webkit-scrollbar-thumb {
+  background: rgba(234, 179, 8, 0.35);
+  border-radius: 3px;
+}
+.game-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 179, 8, 0.55);
+}
+
+/* Crisp glassless dark panel over WebGL (zero backdrop-filter stall on software WebGL) */
+.hud-surface {
+  background: rgba(14, 24, 20, 0.86);
+  border: 1px solid rgba(246, 243, 234, 0.14);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+
+.hud-surface-warm {
+  background: rgba(20, 29, 23, 0.92);
+  border: 1px solid rgba(245, 184, 46, 0.28);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+}
+
+.hud-btn {
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
+}
+.hud-btn:active {
+  transform: scale(0.97);
+}
